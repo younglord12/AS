@@ -13,18 +13,5 @@ class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
-
-        val editTextUsername: EditText = findViewById(R.id.editTextUsername)
-        val buttonSend: Button = findViewById(R.id.buttonSend)
-
-        buttonSend.setOnClickListener {
-            val username = editTextUsername.text.toString()
-
-            val intent = Intent(this, SecondActivity::class.java).apply {
-                putExtra("USERNAME_KEY", username)
-            }
-
-            startActivity(intent)
-        }
     }
 }
